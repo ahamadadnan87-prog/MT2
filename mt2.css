@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f4f8;
+    color: #333;
+}
+
+.container {
+    width: 90%;
+    max-width: 950px;
+    margin: 30px auto;
+    background-color: white;
+    border: 2px solid #173b60;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px gray;
+    overflow: hidden;
+}
+
+header {
+    background-color: #102f52;
+    color: white;
+    padding: 15px;
+}
+
+header h2 {
+    font-size: 24px;
+}
+
+header p {
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+nav {
+    background-color: #194b7c;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 25px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+.product {
+    display: flex;
+    align-items: center;
+    padding: 25px;
+    gap: 30px;
+}
+
+.product-image {
+    width: 50%;
+}
+
+.product-image img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border: 3px solid #173b60;
+    border-radius: 10px;
+}
+
+.product-details {
+    width: 50%;
+}
+
+.product-details h2 {
+    color: #173b60;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.product-details p {
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.product-details h3 {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+ul {
+    padding-left: 20px;
+    line-height: 1.8;
+    font-size: 13px;
+}
+
+.price {
+    margin: 15px 0;
+}
+
+.discount {
+    color: red;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.original {
+    color: gray;
+    text-decoration: line-through;
+    margin-left: 10px;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    font-size: 13px;
+    margin-right: 5px;
+}
+
+.buy {
+    background-color: #0875c1;
+}
+
+.cart {
+    background-color: #e59b38;
+}
+
+button:hover {
+    background-color: #102f52;
+    transform: scale(1.05);
+}
+
+@media (max-width: 600px) {
+    .product {
+        flex-direction: column;
+    }
+
+    .product-image,
+    .product-details {
+        width: 100%;
+    }
+}
